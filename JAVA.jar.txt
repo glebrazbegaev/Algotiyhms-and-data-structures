@@ -1,0 +1,22 @@
+import java.util.LinkedList;
+
+public class Main {
+    public static void main(String[] args) {
+        // Создаем стек на основе LinkedList
+        LinkedList<String> stack = new LinkedList<>();
+        
+        // Добавляем элементы в стек (push)
+        stack.push("a");
+        stack.push("b");
+        stack.push("c");
+        
+        System.out.println("Стек после добавления элементов: " + stack);
+        
+        // Удаляем элементы из стека (pop)
+        System.out.println("Удаленные элементы:");
+        System.out.println(stack.pop());  // Удаляет "c"
+        System.out.println(stack.pop());  // Удаляет "b"
+        
+        System.out.println("Стек после удаления элементов: " + stack);
+    }
+}

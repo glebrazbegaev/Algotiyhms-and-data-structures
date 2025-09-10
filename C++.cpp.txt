@@ -1,0 +1,40 @@
+#include <iostream>
+#include <stack>
+using namespace std;
+
+int main() {
+    // Создаем стек
+    stack<string> stack;
+    
+    // Добавляем элементы в стек (push)
+    stack.push("a");
+    stack.push("b");
+    stack.push("c");
+    
+    // Для вывода содержимого создаем временную копию
+    stack<string> temp = stack;
+    cout << "Стек после добавления элементов: ";
+    while (!temp.empty()) {
+        cout << temp.top() << " ";
+        temp.pop();
+    }
+    cout << endl;
+    
+    // Удаляем элементы из стека (pop)
+    cout << "Удаленные элементы:" << endl;
+    cout << stack.top() << endl;  // Выводит "c"
+    stack.pop();                  // Удаляет "c"
+    cout << stack.top() << endl;  // Выводит "b"
+    stack.pop();                  // Удаляет "b"
+    
+    // Вывод оставшихся элементов
+    temp = stack;
+    cout << "Стек после удаления элементов: ";
+    while (!temp.empty()) {
+        cout << temp.top() << " ";
+        temp.pop();
+    }
+    cout << endl;
+    
+    return 0;
+}
